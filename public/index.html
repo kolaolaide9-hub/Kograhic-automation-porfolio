@@ -44,8 +44,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WDP2JCJFTV"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WDP2JCJFTV');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LWSVMWPZYK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LWSVMWPZYK');</script>
 
 <style>
 /* ─── DESIGN TOKENS ─────────────────────────────────────────── */
@@ -454,7 +454,40 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
 .cs-result-label{font-size:.75rem;color:var(--text-muted);margin-top:4px;}
 .tool-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:.75rem;}
 
+
+/* Restored Booking Automation case study styles */
+.cs-img p{font-size:.72rem;color:var(--text-dim);margin-top:.5rem;font-family:var(--font-mono);}
+.cs-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:2rem 0;}
+.cs-result-item{text-align:center;padding:20px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);}
+.cs-result-num{font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--accent);}
+.cs-result-label{font-size:.75rem;color:var(--text-muted);margin-top:4px;}
+.tool-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:.75rem;}
+#booking-automation{padding:clamp(60px,8vw,100px) 0;scroll-margin-top:72px;}
+.bk-featured{grid-column:1/-1;}
+.bk-note{font-size:.72rem;color:var(--text-dim);line-height:1.6;margin-top:.75rem;}
+.bk-card-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.25rem;}
+.bk-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.25rem;}
+.bk-wrap{max-width:960px;}
+.bk-list{list-style:none;margin-top:.6rem;display:grid;gap:8px;padding:0;}
+.bk-callout{margin-top:1rem;padding:12px 16px;font-size:.8rem;line-height:1.65;color:var(--text-muted);background:rgba(245,158,11,0.06);border:1px solid rgba(245,158,11,0.2);border-radius:var(--r);}
+.bk-stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:.9rem;}
+.bk-stack-item{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:12px 14px;}
+.bk-diagram{display:grid;gap:12px;margin-top:1rem;}
+.bk-lane{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:clamp(14px,2.5vw,22px);}
+.bk-lane--down{border-style:dashed;border-color:rgba(0,212,255,0.3);}
+.bk-lane-label{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;}
+.bk-flow{display:flex;align-items:stretch;gap:6px;}
+.bk-node{flex:1 1 0;min-width:0;background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:12px 10px;text-align:center;}
+.bk-node-ico{display:block;font-size:1.25rem;margin-bottom:6px;}
+.bk-node--resp{border-color:rgba(34,197,94,0.4);}
+.bk-arrow{flex:0 0 22px;display:grid;place-items:center;color:var(--accent);font-family:var(--font-mono);}
+.bk-handoff{text-align:center;font-size:.75rem;color:var(--text-muted);line-height:1.5;padding:0 8px;}
+.bk-outcomes-label{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin:16px 0 10px;}
+.bk-notify-handoff{text-align:center;font-size:.75rem;color:var(--text-muted);line-height:1.5;padding:8px 8px 0;}
+.bk-outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+.bk-outcome{background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.25);border-radius:10px;padding:12px 10px;text-align:center;}
 </style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body class="market-ng" id="body">
 
@@ -543,9 +576,9 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
     <!-- Hero trust pills -->
     <div class="hero-pills reveal reveal-delay-2">
       <span class="hero-pill">✓ AI Powered</span>
-      <span class="hero-pill">✓ WhatsApp Integrated</span>
-      <span class="hero-pill">✓ CRM Connected</span>
-      <span class="hero-pill">✓ Available 24/7</span>
+      <span class="hero-pill">✓ WhatsApp Integration Options</span>
+      <span class="hero-pill">✓ CRM Integration Options</span>
+      <span class="hero-pill">✓ Always-on Workflow Design</span>
     </div>
 
     <div class="hero-actions reveal reveal-delay-3">
@@ -558,20 +591,20 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
 
     <div class="hero-stats reveal">
       <div class="stat-item">
-        <div class="stat-num">24<span>/7</span></div>
-        <div class="stat-label">Lead Capture</div>
+        <div class="stat-num">3–7</div>
+        <div class="stat-label">Package Delivery Days</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num"><span>3×</span></div>
-        <div class="stat-label">More Qualified Leads</div>
+        <div class="stat-num">3</div>
+        <div class="stat-label">Service Packages</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">48<span>h</span></div>
-        <div class="stat-label">Typical Deploy Time</div>
+        <div class="stat-num">50<span>%</span></div>
+        <div class="stat-label">Deposit to Start</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">4<span>+</span></div>
-        <div class="stat-label">Countries Served</div>
+        <div class="stat-num">NG + Global</div>
+        <div class="stat-label">Target Markets</div>
       </div>
     </div>
   </div>
@@ -585,22 +618,22 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
     <div class="trust-scroll" aria-hidden="true">
       <!-- First set -->
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg> Botpress Specialist</div>
-      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8m-4-4v4"/></svg> WhatsApp Business API</div>
-      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg> OpenAI GPT-4</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8m-4-4v4"/></svg> WhatsApp Platform Options</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg> OpenAI Models</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> ManyChat Pro</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg> Make.com / Zapier</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg> n8n Automation</div>
-      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Calendly Integration</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Calendly Booking Options</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg> HubSpot CRM</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M3 9h18M9 21V9"/></svg> Airtable</div>
       <!-- Duplicate for seamless scroll -->
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg> Botpress Specialist</div>
-      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8m-4-4v4"/></svg> WhatsApp Business API</div>
-      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg> OpenAI GPT-4</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8m-4-4v4"/></svg> WhatsApp Platform Options</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg> OpenAI Models</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> ManyChat Pro</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg> Make.com / Zapier</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg> n8n Automation</div>
-      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Calendly Integration</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Calendly Booking Options</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg> HubSpot CRM</div>
       <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="var(--text-muted)"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M3 9h18M9 21V9"/></svg> Airtable</div>
     </div>
@@ -668,7 +701,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
     <div class="section-header reveal">
       <span class="badge badge-cyan" style="margin-bottom:1rem;">What I Build</span>
       <h2 class="section-title" id="services-heading">AI Systems That Work<br/>While You Sleep</h2>
-      <p class="section-sub">Every service is built to one outcome: more qualified leads converted into paying clients — automatically.</p>
+      <p class="section-sub">Every service is designed to help businesses capture enquiries, qualify prospects, and manage follow-up with less manual work.</p>
     </div>
 
     <div class="grid-3 reveal">
@@ -676,28 +709,28 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
       <article class="card svc-card">
         <div class="svc-icon" style="background:rgba(0,212,255,0.12);">🤖</div>
         <h3 class="svc-title">Botpress AI Chatbots</h3>
-        <p class="svc-desc">Intelligent conversational agents that understand your business, answer questions, qualify leads, and hand off hot prospects — built on GPT-4.</p>
-        <div class="svc-tags"><span class="tag">Lead Qualification</span><span class="tag">FAQ Automation</span><span class="tag">CRM Sync</span></div>
+        <p class="svc-desc">Conversational agents configured around your business to answer questions, qualify enquiries, and support human handoff using a suitable AI model and platform.</p>
+        <div class="svc-tags"><span class="tag">Lead Qualification</span><span class="tag">FAQ Automation</span><span class="tag">CRM Integration Options</span></div>
       </article>
 
       <article class="card svc-card">
         <div class="svc-icon" style="background:rgba(37,211,102,0.12);">💬</div>
         <h3 class="svc-title">WhatsApp Automation</h3>
-        <p class="svc-desc">End-to-end WhatsApp Business API flows: instant responses, drip sequences, broadcast campaigns, and automated follow-ups that keep leads warm.</p>
+        <p class="svc-desc">WhatsApp automation for eligible businesses, with messaging and follow-up features configured around the approved WhatsApp Business Platform account, provider requirements, and agreed scope.</p>
         <div class="svc-tags"><span class="tag">WhatsApp API</span><span class="tag">Auto Follow-up</span><span class="tag">Broadcast</span></div>
       </article>
 
       <article class="card svc-card">
         <div class="svc-icon" style="background:rgba(124,58,237,0.12);">🎯</div>
         <h3 class="svc-title">Lead Qualification Systems</h3>
-        <p class="svc-desc">Custom scoring flows that ask the right questions, filter tyre-kickers, and deliver only sales-ready prospects to your team.</p>
+        <p class="svc-desc">Custom qualification flows that ask relevant questions, apply agreed scoring criteria, and help your team prioritize and route enquiries.</p>
         <div class="svc-tags"><span class="tag">Lead Scoring</span><span class="tag">Segmentation</span><span class="tag">Auto-routing</span></div>
       </article>
 
       <article class="card svc-card">
         <div class="svc-icon" style="background:rgba(245,158,11,0.12);">📅</div>
         <h3 class="svc-title">Appointment Booking Automation</h3>
-        <p class="svc-desc">Calendly-integrated booking bots that schedule, remind, and reschedule appointments without a single back-and-forth email.</p>
+        <p class="svc-desc">Booking workflows that can connect to Calendly or another supported scheduling platform, subject to account access, available features, and agreed scope.</p>
         <div class="svc-tags"><span class="tag">Calendly</span><span class="tag">Reminders</span><span class="tag">No-show Reduction</span></div>
       </article>
 
@@ -859,8 +892,8 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center;">
       <div class="reveal">
         <span class="badge badge-cyan" style="margin-bottom:1rem;">The Process</span>
-        <h2 class="section-title" id="how-heading">From Brief to<br/>Live Bot in 5 Steps</h2>
-        <p class="section-sub">A clear, collaborative process with no surprises — and a working prototype you can test before final delivery.</p>
+        <h2 class="section-title" id="how-heading">From Brief to<br/>Launch in 5 Steps</h2>
+        <p class="section-sub">A clear, collaborative process with agreed deliverables, review points, and testing before launch.</p>
         <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem;">Start the Process →</a>
       </div>
 
@@ -868,7 +901,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
         <div class="step" role="listitem">
           <div class="step-num" aria-hidden="true">01</div>
           <div class="step-content">
-            <h3>Discovery Call (Free)</h3>
+            <h3>Project Discovery</h3>
             <p>We map your current lead flow, identify the biggest bottlenecks, and scope the ideal automation solution.</p>
           </div>
         </div>
@@ -883,7 +916,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           <div class="step-num" aria-hidden="true">03</div>
           <div class="step-content">
             <h3>Build & Integrate</h3>
-            <p>Bot built on Botpress/ManyChat, connected to your CRM, WhatsApp, and calendar. Usually complete within 5–10 business days.</p>
+            <p>The agreed solution is built on the selected platform. Required integrations depend on platform support, account access, approvals, and project scope. The delivery schedule is confirmed before work begins.</p>
           </div>
         </div>
         <div class="step" role="listitem">
@@ -897,7 +930,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           <div class="step-num" aria-hidden="true">05</div>
           <div class="step-content">
             <h3>Launch & Support</h3>
-            <p>Go live with confidence. I provide 30-day post-launch support and a training session so your team can make minor updates independently.</p>
+            <p>After launch, any agreed support, handover documentation, and team training are provided according to the project terms.</p>
           </div>
         </div>
       </div>
@@ -937,7 +970,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
     <div class="section-header reveal">
       <span class="badge badge-cyan" style="margin-bottom:1rem;">Portfolio</span>
       <h2 class="section-title" id="portfolio-heading">Real Problems.<br/>Real Automation.</h2>
-      <p class="section-sub">Documented builds with full workflow breakdowns and outcome data.</p>
+      <p class="section-sub">A deployed Botpress project, a locally tested automation build, and clearly labelled demo concepts.</p>
     </div>
 
     <div class="grid-2 reveal">
@@ -946,20 +979,15 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
       <article class="card portfolio-card">
         <div class="pf-header">
           <div>
-            <div class="pf-industry">Real Estate · Lagos</div>
-            <h3 class="pf-title">PrimeNest Properties Lead Qualifier</h3>
+            <div class="pf-industry">Real Estate · Portfolio Project</div>
+            <h3 class="pf-title">PrimeNest Realty Chatbot</h3>
           </div>
-          <span class="badge badge-green">Live</span>
+          <span class="badge badge-green">Deployed Botpress Project</span>
         </div>
-        <div class="pf-problem">❌ Problem: Sales team spending 3+ hours/day manually responding to WhatsApp enquiries, most of which were unqualified browsers.</div>
-        <p class="pf-solution">Built a Botpress chatbot integrated with WhatsApp Business API. The bot qualifies intent, budget, and location, then pushes hot leads to the CRM and notifies the agent in real time.</p>
-        <div class="pf-results">
-          <div class="pf-result"><div class="pf-result-num">80%</div><div class="pf-result-label">Response time cut</div></div>
-          <div class="pf-result"><div class="pf-result-num">3×</div><div class="pf-result-label">Qualified leads</div></div>
-          <div class="pf-result"><div class="pf-result-num">24/7</div><div class="pf-result-label">Coverage</div></div>
-        </div>
+        <p class="pf-solution">A real-estate chatbot project built in Botpress, tested and deployed. The portfolio includes screenshots of the actual workflow. This project is presented as a Botpress build; additional channel and CRM integrations are not claimed.</p>
         <div class="pf-tools">
-          <span class="tag">Botpress</span><span class="tag">WhatsApp API</span><span class="tag">Airtable</span><span class="tag">Make.com</span>
+          <span class="tag">Botpress</span>
+          <span class="tag">Built, tested and deployed</span>
         </div>
       </article>
 
@@ -967,62 +995,69 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
       <article class="card portfolio-card">
         <div class="pf-header">
           <div>
-            <div class="pf-industry">E-commerce · Nigeria</div>
+            <div class="pf-industry">E-commerce · Demo Scenario</div>
             <h3 class="pf-title">Fashion Brand Instagram DM Automation</h3>
           </div>
-          <span class="badge badge-green">Live</span>
+          <span class="badge badge-cyan">Demo Concept</span>
         </div>
-        <div class="pf-problem">❌ Problem: 200+ Instagram DMs/day going unanswered for hours, losing impulse buyers to competitors.</div>
-        <p class="pf-solution">ManyChat automation that replies to every DM within seconds, asks size/style preferences, and sends a direct checkout link — with abandoned-cart follow-up sequences.</p>
-        <div class="pf-results">
-          <div class="pf-result"><div class="pf-result-num">&lt;10s</div><div class="pf-result-label">Response time</div></div>
-          <div class="pf-result"><div class="pf-result-num">45%</div><div class="pf-result-label">DM→order rate</div></div>
-          <div class="pf-result"><div class="pf-result-num">0</div><div class="pf-result-label">Missed DMs</div></div>
-        </div>
-        <div class="pf-tools">
-          <span class="tag">ManyChat</span><span class="tag">Instagram API</span><span class="tag">Google Sheets</span><span class="tag">Zapier</span>
-        </div>
+        <p class="pf-problem">Example business challenge: handling product enquiries and order questions arriving through Instagram messages.</p>
+        <p class="pf-solution">A proposed automation concept covering enquiry responses, product-preference questions and a possible route to order information. Platform connections and performance outcomes would be confirmed during project scoping.</p>
+        <div class="pf-tools"><span class="tag">Proposed workflow</span><span class="tag">Not a deployed client system</span></div>
       </article>
 
       <!-- Project 3 -->
       <article class="card portfolio-card">
         <div class="pf-header">
           <div>
-            <div class="pf-industry">Clinic · Abuja</div>
+            <div class="pf-industry">Healthcare · Demo Scenario</div>
             <h3 class="pf-title">MediCare Appointment Booking Bot</h3>
           </div>
-          <span class="badge badge-cyan">Demo Build</span>
+          <span class="badge badge-cyan">Demo Concept</span>
         </div>
-        <div class="pf-problem">❌ Problem: Clinic front desk overwhelmed with booking calls; patients calling after hours getting no response.</div>
-        <p class="pf-solution">WhatsApp booking bot that handles appointment scheduling 24/7, sends reminders 24h and 1h before, and collects pre-visit intake information automatically.</p>
-        <div class="pf-results">
-          <div class="pf-result"><div class="pf-result-num">~40%</div><div class="pf-result-label">Fewer no-shows</div></div>
-          <div class="pf-result"><div class="pf-result-num">2h</div><div class="pf-result-label">Freed/day</div></div>
-          <div class="pf-result"><div class="pf-result-num">24/7</div><div class="pf-result-label">Booking</div></div>
-        </div>
-        <div class="pf-tools">
-          <span class="tag">Botpress</span><span class="tag">Calendly</span><span class="tag">WhatsApp API</span><span class="tag">n8n</span>
-        </div>
+        <p class="pf-problem">Example business challenge: managing appointment enquiries and requests outside normal reception hours.</p>
+        <p class="pf-solution">A proposed booking workflow covering appointment enquiries, collection of requested details and a possible staff handoff. Calendar, messaging and reminder integrations would depend on the agreed scope.</p>
+        <div class="pf-tools"><span class="tag">Proposed workflow</span><span class="tag">Not a deployed client system</span></div>
       </article>
 
       <!-- Project 4 -->
       <article class="card portfolio-card">
         <div class="pf-header">
           <div>
-            <div class="pf-industry">Property Developer · UAE</div>
+            <div class="pf-industry">Real Estate · Demo Scenario</div>
             <h3 class="pf-title">Dubai Off-Plan Sales Lead Qualifier</h3>
           </div>
-          <span class="badge badge-cyan">Demo Build</span>
+          <span class="badge badge-cyan">Demo Concept</span>
         </div>
-        <div class="pf-problem">❌ Problem: High-volume Facebook Ads leads from multiple nationalities — no way to pre-qualify before agent handoff.</div>
-        <p class="pf-solution">Multilingual Botpress bot (English/Arabic) that qualifies investor nationality, budget (AED), timeline, and preferred payment plan before routing to the correct sales agent.</p>
-        <div class="pf-results">
-          <div class="pf-result"><div class="pf-result-num">60%</div><div class="pf-result-label">Qual rate</div></div>
-          <div class="pf-result"><div class="pf-result-num">2</div><div class="pf-result-label">Languages</div></div>
-          <div class="pf-result"><div class="pf-result-num">Auto</div><div class="pf-result-label">CRM Sync</div></div>
+        <p class="pf-problem">Example business challenge: organising property enquiries by budget, preferred location and purchase timeline.</p>
+        <p class="pf-solution">A proposed qualification conversation for property enquiries. Language options, lead routing and CRM integrations would be selected and tested according to the client's requirements.</p>
+        <div class="pf-tools"><span class="tag">Proposed workflow</span><span class="tag">Not a deployed client system</span></div>
+      </article>
+
+      <!-- Restored genuine Booking & Lead Automation portfolio project -->
+      <article class="card portfolio-card bk-featured">
+        <div class="pf-header">
+          <div>
+            <div class="pf-industry">Business Automation · Own Project</div>
+            <h3 class="pf-title">Booking &amp; Lead Automation System</h3>
+          </div>
+          <span class="badge badge-cyan">Tested Locally</span>
+        </div>
+        <p class="pf-solution">A locally tested workflow connecting website enquiry intake, Node-RED validation, a Flask API, SQLite lead storage, Telegram alerts and email notifications.</p>
+        <div class="bk-meta">
+          <span class="tag">Own Portfolio Project</span>
+          <span class="tag">Not publicly deployed</span>
         </div>
         <div class="pf-tools">
-          <span class="tag">Botpress</span><span class="tag">OpenAI</span><span class="tag">HubSpot</span><span class="tag">WhatsApp</span>
+          <span class="tag">Formspree</span>
+          <span class="tag">Node-RED</span>
+          <span class="tag">Python</span>
+          <span class="tag">Flask</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Telegram Bot API</span>
+          <span class="tag">SMTP Email</span>
+        </div>
+        <div class="bk-card-actions">
+          <a href="#booking-automation" class="btn btn-primary btn-sm">Read Full Case Study →</a>
         </div>
       </article>
 
@@ -1051,38 +1086,38 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
       <article class="card workflow-card">
         <div class="wf-img" style="padding:0;background:#000;"><img src="https://i.ibb.co/mrgmRrrP/Screenshot-20260606-222246.jpg" alt="PrimeNest Botpress — Main Conversation Flow" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;"/></div>
         <h3 class="wf-title">Main Conversation Flow</h3>
-        <p class="wf-desc">The entry point of the bot — greeting node, intent detection, and initial routing logic that determines whether the user wants to buy, rent, or inquire about a listing.</p>
-        <div class="wf-outcome">↑ Instant response to every incoming inquiry</div>
+        <p class="wf-desc">The Botpress canvas shows the greeting, intent-detection, and initial routing structure for enquiries about buying, renting, or property listings.</p>
+        <div class="wf-outcome">Flow design: initial greeting and enquiry routing</div>
       </article>
       <article class="card workflow-card">
         <div class="wf-img" style="padding:0;background:#000;"><img src="https://i.ibb.co/fsR5Xzn/Screenshot-20260606-222307.jpg" alt="PrimeNest Botpress — Lead Qualification Branch" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;"/></div>
         <h3 class="wf-title">Lead Qualification Branch</h3>
-        <p class="wf-desc">The qualification nodes that capture budget range, property type preference, and purchase timeline — scoring each lead before routing to an agent.</p>
-        <div class="wf-outcome">↑ Only sales-ready leads reach the agent</div>
+        <p class="wf-desc">The qualification branch is structured around budget range, property type, and purchase timeline, with decision logic intended to support lead prioritisation.</p>
+        <div class="wf-outcome">Flow design: qualification criteria and lead routing</div>
       </article>
       <article class="card workflow-card">
         <div class="wf-img" style="padding:0;background:#000;"><img src="https://i.ibb.co/fGkH2sMH/Screenshot-20260606-222320.jpg" alt="PrimeNest Botpress — Property Inquiry Flow" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;"/></div>
         <h3 class="wf-title">Property Inquiry Flow</h3>
-        <p class="wf-desc">Nodes handling specific property questions — location, bedroom count, amenities — with dynamic responses based on the user's stated preferences.</p>
-        <div class="wf-outcome">↑ Personalised replies without human input</div>
+        <p class="wf-desc">The property enquiry branch covers questions about location, bedroom count, and amenities, with response paths based on stated preferences.</p>
+        <div class="wf-outcome">Flow design: property questions and response paths</div>
       </article>
       <article class="card workflow-card">
         <div class="wf-img" style="padding:0;background:#000;"><img src="https://i.ibb.co/Lzzj3720/Screenshot-20260606-222336.jpg" alt="PrimeNest Botpress — Appointment Booking Branch" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;"/></div>
         <h3 class="wf-title">Appointment Booking Branch</h3>
-        <p class="wf-desc">The scheduling flow — prompts the user to book a viewing, collects contact details, and triggers a Calendly link or direct agent notification automatically.</p>
-        <div class="wf-outcome">↑ Viewings booked without agent involvement</div>
+        <p class="wf-desc">The booking branch prompts the user about arranging a viewing and collects relevant contact details. A live Calendly connection or automatic agent notification is not claimed here.</p>
+        <div class="wf-outcome">Flow design: viewing enquiry and booking handoff</div>
       </article>
       <article class="card workflow-card">
         <div class="wf-img" style="padding:0;background:#000;"><img src="https://i.ibb.co/zTCXqV65/Screenshot-20260606-222412.jpg" alt="PrimeNest Botpress — CRM Handoff Flow" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;"/></div>
         <h3 class="wf-title">CRM Handoff Flow</h3>
-        <p class="wf-desc">The final stage — qualified lead data is packaged and sent to the CRM via webhook, with an instant WhatsApp or email alert fired to the assigned agent.</p>
-        <div class="wf-outcome">↑ Zero manual data entry, 100% lead capture</div>
+        <p class="wf-desc">The canvas shows a proposed lead handoff stage. A live CRM webhook, WhatsApp notification, or email alert is not claimed as a completed integration.</p>
+        <div class="wf-outcome">Flow design: structured lead handoff</div>
       </article>
       <article class="card workflow-card">
         <div class="wf-img" style="padding:0;background:#000;"><img src="https://i.ibb.co/Z11vzLnc/Screenshot-20260606-222421.jpg" alt="PrimeNest Botpress — Full Flow Overview" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;"/></div>
         <h3 class="wf-title">Full Flow Overview</h3>
-        <p class="wf-desc">The complete PrimeNest bot architecture on the Botpress canvas — all branches, decision nodes, integrations, and fallback paths visible in one view.</p>
-        <div class="wf-outcome">↑ Complete end-to-end lead pipeline in one bot</div>
+        <p class="wf-desc">The Botpress canvas provides an overview of the conversation branches, decision nodes, and fallback paths in the PrimeNest project.</p>
+        <div class="wf-outcome">Project view: overall Botpress conversation architecture</div>
       </article>
     </div>
     <div style="text-align:center;margin-top:32px;" class="reveal">
@@ -1106,7 +1141,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
       <!-- PROJECT 2 — COMING SOON -->
       <article class="card gp-card" style="opacity:.75;">
         <div style="display:flex;gap:8px;margin-bottom:12px;">
-          <span class="badge" style="font-size:.7rem;background:rgba(255,255,255,0.05);border-color:var(--border);color:var(--text-muted);">🔨 In Development</span>
+          <span class="badge" style="font-size:.7rem;background:rgba(255,255,255,0.05);border-color:var(--border);color:var(--text-muted);">Concept — Not Yet Built</span>
         </div>
         <div class="gp-img" style="background:linear-gradient(135deg,rgba(0,102,255,0.08),rgba(0,212,255,0.05));display:grid;place-items:center;aspect-ratio:16/9;border-radius:var(--r);margin-bottom:1.25rem;">
           <div style="text-align:center;">
@@ -1115,8 +1150,8 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           </div>
         </div>
         <h3 class="gp-title">WhatsApp Lead Capture Automation</h3>
-        <p class="gp-desc">End-to-end WhatsApp Business API flow for SMEs — captures leads, sends instant responses, qualifies intent, and syncs to CRM with zero manual work.</p>
-        <div class="gp-outcome">⚡ Target: &lt;5s response time, 24/7 coverage</div>
+        <p class="gp-desc">A proposed WhatsApp enquiry workflow for SMEs, covering lead capture, automated responses, intent qualification, and potential CRM handoff, subject to platform access and integration requirements.</p>
+        <div class="gp-outcome">Proposed goal: more consistent enquiry handling and follow-up</div>
         <div class="pf-tools" style="margin:12px 0;">
           <span class="tag">WhatsApp API</span><span class="tag">n8n</span><span class="tag">HubSpot</span><span class="tag">Make.com</span>
         </div>
@@ -1128,7 +1163,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
       <!-- PROJECT 3 — COMING SOON -->
       <article class="card gp-card" style="opacity:.75;">
         <div style="display:flex;gap:8px;margin-bottom:12px;">
-          <span class="badge" style="font-size:.7rem;background:rgba(255,255,255,0.05);border-color:var(--border);color:var(--text-muted);">🔨 In Development</span>
+          <span class="badge" style="font-size:.7rem;background:rgba(255,255,255,0.05);border-color:var(--border);color:var(--text-muted);">Concept — Not Yet Built</span>
         </div>
         <div class="gp-img" style="background:linear-gradient(135deg,rgba(0,102,255,0.08),rgba(0,212,255,0.05));display:grid;place-items:center;aspect-ratio:16/9;border-radius:var(--r);margin-bottom:1.25rem;">
           <div style="text-align:center;">
@@ -1137,8 +1172,8 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           </div>
         </div>
         <h3 class="gp-title">AI Appointment Booking Workflow</h3>
-        <p class="gp-desc">WhatsApp intake → Calendly slot selection → automated confirmation and reminder sequences at 24h and 1h before the appointment — post-visit follow-up included.</p>
-        <div class="gp-outcome">⚡ Target: ~40% fewer no-shows</div>
+        <p class="gp-desc">A proposed appointment workflow connecting enquiry intake with scheduling, confirmations, reminders, and post-appointment follow-up, subject to supported platform integrations.</p>
+        <div class="gp-outcome">Proposed goal: clearer appointment reminders and follow-up</div>
         <div class="pf-tools" style="margin:12px 0;">
           <span class="tag">Botpress</span><span class="tag">Calendly</span><span class="tag">WhatsApp</span><span class="tag">n8n</span>
         </div>
@@ -1150,7 +1185,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
       <!-- PROJECT 4 — COMING SOON -->
       <article class="card gp-card" style="opacity:.75;">
         <div style="display:flex;gap:8px;margin-bottom:12px;">
-          <span class="badge" style="font-size:.7rem;background:rgba(255,255,255,0.05);border-color:var(--border);color:var(--text-muted);">🔨 In Development</span>
+          <span class="badge" style="font-size:.7rem;background:rgba(255,255,255,0.05);border-color:var(--border);color:var(--text-muted);">Concept — Not Yet Built</span>
         </div>
         <div class="gp-img" style="background:linear-gradient(135deg,rgba(0,102,255,0.08),rgba(0,212,255,0.05));display:grid;place-items:center;aspect-ratio:16/9;border-radius:var(--r);margin-bottom:1.25rem;">
           <div style="text-align:center;">
@@ -1159,8 +1194,8 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           </div>
         </div>
         <h3 class="gp-title">CRM Lead Routing Automation</h3>
-        <p class="gp-desc">AI-scored leads automatically routed to the correct sales agent based on language, region, and budget tier — with full conversation context synced to HubSpot.</p>
-        <div class="gp-outcome">⚡ Target: agents only receive pre-qualified leads</div>
+        <p class="gp-desc">A proposed CRM workflow that scores and routes enquiries using agreed criteria such as language, region, and budget, with conversation context passed to a supported CRM where configured.</p>
+        <div class="gp-outcome">Proposed goal: help sales teams prioritise relevant enquiries</div>
         <div class="pf-tools" style="margin:12px 0;">
           <span class="tag">HubSpot</span><span class="tag">Zapier</span><span class="tag">OpenAI</span><span class="tag">Make.com</span>
         </div>
@@ -1186,21 +1221,21 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
   <div class="container">
     <div class="section-header reveal" style="text-align:center;">
       <span class="badge badge-cyan" style="margin-bottom:1rem;">Why Kograhic</span>
-      <h2 class="section-title" id="why-ko-heading">Why Businesses Choose Kograhic</h2>
-      <p class="section-sub" style="margin:0 auto;">Not just a dev-for-hire. A strategic partner who understands what drives conversion.</p>
+      <h2 class="section-title" id="why-ko-heading">A Practical Approach to Business Automation</h2>
+      <p class="section-sub" style="margin:0 auto;">Clear project scope, direct communication and automation designed around the workflow your business needs.</p>
     </div>
     <div class="why-grid reveal">
-      <div class="why-card"><div class="why-icon">🎯</div><div><h3>Custom-Built Solutions</h3><p>Every system is built around your specific workflow, brand voice, and business goals — not a recycled template.</p></div></div>
-      <div class="why-card"><div class="why-icon">🤝</div><div><h3>Direct Builder Communication</h3><p>You speak directly with the person building your system — no account managers, no handoffs, no communication gaps.</p></div></div>
-      <div class="why-card"><div class="why-icon">⚡</div><div><h3>Fast Implementation Cycles</h3><p>Working prototype within 48 hours. Most full projects delivered in 5–10 business days from kickoff.</p></div></div>
-      <div class="why-card"><div class="why-icon">🧠</div><div><h3>Modern AI Technology Stack</h3><p>Built on production-grade platforms: Botpress, OpenAI, WhatsApp Business API — not low-code toys.</p></div></div>
-      <div class="why-card"><div class="why-icon">🔍</div><div><h3>Transparent Development Process</h3><p>You see the architecture before I build it. Wireframes, flow diagrams, and integration maps shared upfront.</p></div></div>
-      <div class="why-card"><div class="why-icon">💰</div><div><h3>Affordable vs Traditional Agencies</h3><p>Enterprise-quality results at independent specialist pricing. No inflated agency overhead passed to you.</p></div></div>
-      <div class="why-card"><div class="why-icon">🛡️</div><div><h3>Ongoing Post-Launch Support</h3><p>30-day included support after every deployment. Monthly retainer options for teams who want a long-term partner.</p></div></div>
-      <div class="why-card"><div class="why-icon">📈</div><div><h3>Business-Focused Strategy</h3><p>Every automation decision is driven by one question: does this increase qualified leads or reduce manual work?</p></div></div>
+      <div class="why-card"><div class="why-icon">🎯</div><div><h3>Workflow-Led Design</h3><p>We start by understanding the process you want to improve, then agree on a suitable automation scope.</p></div></div>
+      <div class="why-card"><div class="why-icon">🤝</div><div><h3>Direct Communication</h3><p>Discuss requirements and project decisions directly with the person handling the implementation.</p></div></div>
+      <div class="why-card"><div class="why-icon">🧩</div><div><h3>Scoped Implementation</h3><p>Tools, integrations and delivery requirements are selected according to the agreed project scope.</p></div></div>
+      <div class="why-card"><div class="why-icon">⚙️</div><div><h3>Practical Automation</h3><p>Explore suitable chatbot, lead-intake and business-process automation options for your operations.</p></div></div>
+      <div class="why-card"><div class="why-icon">🔍</div><div><h3>Transparent Scope</h3><p>Requirements, deliverables, revisions, timeline and third-party dependencies are clarified before work begins.</p></div></div>
+      <div class="why-card"><div class="why-icon">💡</div><div><h3>Suitable Tools</h3><p>Technology choices depend on the workflow, available platforms, integration requirements and project budget.</p></div></div>
+      <div class="why-card"><div class="why-icon">📋</div><div><h3>Clear Handover</h3><p>Handover expectations and any agreed documentation are defined as part of the project scope.</p></div></div>
+      <div class="why-card"><div class="why-icon">📈</div><div><h3>Business-Focused Planning</h3><p>We focus on the operational problem, the intended workflow and how the proposed system should be evaluated.</p></div></div>
     </div>
     <div style="text-align:center;margin-top:40px;" class="reveal">
-      <a href="#book" class="btn btn-primary" onclick="gtag('event','book_demo_click',{event_category:'lead',event_label:'why'});">Book a Free Strategy Call →</a>
+      <a href="#contact" class="btn btn-primary">Discuss Your Project →</a>
     </div>
   </div>
 </section>
@@ -1211,65 +1246,52 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
 <section id="case-study" aria-labelledby="cs-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="badge badge-gold" style="margin-bottom:1rem;">Case Study</span>
-      <h2 class="section-title" id="cs-heading">Real Estate Lead<br/>Qualification Bot</h2>
-      <p class="section-sub">A deep-dive into how I built a WhatsApp AI system that tripled qualified lead volume for a Lagos property agency.</p>
+      <span class="badge badge-gold" style="margin-bottom:1rem;">Deployed Botpress Project</span>
+      <h2 class="section-title" id="cs-heading">PrimeNest Realty Chatbot</h2>
+      <p class="section-sub">A walkthrough of a Botpress chatbot project built, tested and deployed as part of the Kograhic portfolio.</p>
     </div>
     <div style="max-width:800px;" class="reveal">
       <div class="cs-step">
         <div class="cs-step-num">01</div>
         <div>
-          <h3>The Problem</h3>
-          <p>The client's sales team was spending 3+ hours per day manually filtering WhatsApp messages from potential buyers. Most contacts were casual browsers, not serious buyers — but the team had no way to filter them without a manual conversation. Leads that came in after hours received no response until the next morning, by which time they had often moved to a competitor.</p>
-          <div class="cs-img"><span style="font-size:2rem;">📊</span><p>[ Screenshot: WhatsApp inbox overload — placeholder ]</p></div>
+          <h3>Project Objective</h3>
+          <p>The project explores how a conversational chatbot can help a real-estate business respond to common property enquiries and guide visitors through a structured conversation.</p>
         </div>
       </div>
       <div class="cs-step">
         <div class="cs-step-num">02</div>
         <div>
-          <h3>The Solution</h3>
-          <p>I built a Botpress AI chatbot connected to WhatsApp Business API. The bot greets every incoming message instantly, qualifies intent (buy/rent/invest), captures location preference and budget, then routes only high-intent leads to the sales team's CRM with a full conversation summary and contact details.</p>
+          <h3>Botpress Implementation</h3>
+          <p>I built the chatbot in Botpress, arranging its conversation flow and response paths around a real-estate enquiry scenario. The implementation and workflow are represented in the project screenshots.</p>
         </div>
       </div>
       <div class="cs-step">
         <div class="cs-step-num">03</div>
         <div>
-          <h3>Workflow Architecture</h3>
-          <p>WhatsApp message → Botpress NLP → Intent classification → Qualification flow (location / budget / timeline) → Lead scoring → If qualified: push to Airtable + notify agent via WhatsApp. If unqualified: nurture sequence.</p>
-          <div class="cs-img"><span style="font-size:2rem;">🏗️</span><p>[ Diagram: Botpress → WhatsApp API → Airtable → Agent notification — placeholder ]</p></div>
+          <h3>Testing and Deployment</h3>
+          <p>The Botpress project was tested and deployed. The portfolio retains screenshots from the actual workflow as supporting evidence of the build.</p>
         </div>
       </div>
       <div class="cs-step">
         <div class="cs-step-num">04</div>
         <div>
-          <h3>Tools Used</h3>
+          <h3>Project Scope</h3>
+          <p>This case study covers the Botpress chatbot project only. WhatsApp Business API connectivity, Airtable CRM synchronisation, Make.com workflows and measured business outcomes are not claimed as completed integrations or results.</p>
           <div class="tool-badges">
-            <span class="tag">Botpress</span><span class="tag">WhatsApp Business API</span><span class="tag">Airtable</span><span class="tag">Make.com</span><span class="tag">OpenAI GPT-4</span>
+            <span class="tag">Botpress</span>
           </div>
         </div>
       </div>
       <div class="cs-step">
         <div class="cs-step-num">05</div>
         <div>
-          <h3>Results</h3>
-          <div class="cs-results">
-            <div class="cs-result-item"><div class="cs-result-num">80%</div><div class="cs-result-label">Reduction in manual response time</div></div>
-            <div class="cs-result-item"><div class="cs-result-num">3×</div><div class="cs-result-label">More qualified leads per week</div></div>
-            <div class="cs-result-item"><div class="cs-result-num">24/7</div><div class="cs-result-label">Lead capture coverage</div></div>
-            <div class="cs-result-item"><div class="cs-result-num">48h</div><div class="cs-result-label">From kickoff to live deployment</div></div>
-          </div>
-        </div>
-      </div>
-      <div class="cs-step">
-        <div class="cs-step-num">06</div>
-        <div>
-          <h3>Key Lesson</h3>
-          <p>The biggest win wasn't the technology — it was giving the sales team permission to only talk to serious buyers. The bot acts as a 24/7 pre-sales assistant, not a replacement for the human relationship that closes deals.</p>
+          <h3>Key Takeaway</h3>
+          <p>A useful chatbot starts with a clearly designed conversation flow, then needs testing against realistic user journeys before it is deployed. Additional channels and business-system integrations should be scoped and verified separately.</p>
         </div>
       </div>
     </div>
     <div style="margin-top:32px;" class="reveal">
-      <a href="#contact" class="btn btn-primary" onclick="gtag('event','book_demo_click',{event_category:'lead',event_label:'case_study'});">Get a Similar System Built →</a>
+      <a href="#contact" class="btn btn-primary" onclick="gtag('event','book_demo_click',{event_category:'lead',event_label:'case_study'});">Discuss a Similar Workflow →</a>
     </div>
   </div>
 </section>
@@ -1277,6 +1299,211 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
 <!-- ═══════════════════════════════════════════════════════════
      BOOK A STRATEGY CALL
 ════════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════
+     CASE STUDY — BOOKING & LEAD AUTOMATION SYSTEM
+     (own portfolio project, tested locally)
+════════════════════════════════════════════════════════════════ -->
+<section id="booking-automation" aria-labelledby="bk-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="badge badge-gold" style="margin-bottom:1rem;">Case Study</span>
+      <h2 class="section-title" id="bk-heading">Booking &amp; Lead<br/>Automation System</h2>
+      <p class="section-sub">A locally tested automation that turns a website enquiry into a validated, stored lead with instant alerts. Built as my own portfolio project — not a paid client engagement.</p>
+      <div class="bk-meta">
+        <span class="badge badge-gold">Own Portfolio Project</span>
+        <span class="badge badge-cyan">Tested Locally</span>
+        <span class="tag">Not publicly deployed</span>
+      </div>
+    </div>
+
+    <div class="bk-wrap reveal">
+
+      <div class="cs-step">
+        <div class="cs-step-num">01</div>
+        <div>
+          <h3>Project Overview</h3>
+          <p>The Kograhic AI Booking &amp; Lead Automation System is my own portfolio project. It demonstrates website enquiry intake, workflow orchestration, backend API integration, database persistence, Telegram alerts and email automation working together as one pipeline.</p>
+          <p>It was built and tested on a local setup. It is not a client project, and it is not presented as publicly deployed production software.</p>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">02</div>
+        <div>
+          <h3>Business Problem</h3>
+          <p>Many small businesses handle website enquiries by hand. The message lands in an inbox, the customer hears nothing back, there is no structured record of the lead, and the owner only finds out when they next check. This project shows how those gaps can be closed with a small, well-defined automation.</p>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">03</div>
+        <div>
+          <h3>Implemented Solution</h3>
+          <ul class="bk-list bk-list--check">
+            <li><strong>Intake:</strong> Formspree receives the website form submission.</li>
+            <li><strong>Validation &amp; orchestration:</strong> Node-RED validates the submission and coordinates the workflow.</li>
+            <li><strong>Synchronous processing:</strong> Node-RED forwards the validated booking to Flask and returns the HTTP response after Flask responds.</li>
+            <li><strong>Persistence:</strong> a Python/Flask API processes the validated booking and stores the lead in SQLite.</li>
+            <li><strong>Alerts:</strong> a Telegram Bot API message announces each new lead.</li>
+            <li><strong>Email:</strong> SMTP sends a receipt acknowledgment to the customer and a notification with the enquiry details to the owner.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">04</div>
+        <div>
+          <h3>Workflow Architecture</h3>
+          <p>The booking follows a sequential request path. Node-RED validates the submission, Flask stores the lead in SQLite, and the HTTP response is returned after Flask responds. After the database commit, Flask starts notification delivery in a background thread; notification delivery does not need to finish before the HTTP response.</p>
+
+          <div class="bk-diagram" role="group" aria-label="Sequential booking workflow: validation, database persistence, HTTP response, and background notifications">
+            <div class="bk-lane">
+              <div class="bk-lane-label">Synchronous request path</div>
+              <div class="bk-flow">
+                <div class="bk-node"><span class="bk-node-ico">📝</span><strong>Website Form</strong><small>Visitor submits an enquiry</small></div>
+                <span class="bk-arrow" aria-hidden="true"></span>
+                <div class="bk-node"><span class="bk-node-ico">📥</span><strong>Formspree</strong><small>Enquiry intake</small></div>
+                <span class="bk-arrow" aria-hidden="true"></span>
+                <div class="bk-node"><span class="bk-node-ico">🔀</span><strong>Node-RED Validation</strong><small>Requires a non-empty Name and valid Email</small></div>
+                <span class="bk-arrow" aria-hidden="true"></span>
+                <div class="bk-node"><span class="bk-node-ico">🐍</span><strong>Flask API</strong><small>Processes the validated booking</small></div>
+                <span class="bk-arrow" aria-hidden="true"></span>
+                <div class="bk-node"><span class="bk-node-ico">🗄️</span><strong>SQLite Lead Storage</strong><small>Lead committed to the database</small></div>
+                <span class="bk-arrow" aria-hidden="true"></span>
+                <div class="bk-node bk-node--resp"><span class="bk-node-ico">⚡</span><strong>HTTP Response</strong><small>Returned after Flask responds</small></div>
+              </div>
+            </div>
+            <div class="bk-lane bk-lane--down">
+              <div class="bk-lane-label">Background notification delivery</div>
+              <div class="bk-notify-handoff">After the database commit, Flask starts notification delivery in a background thread</div>
+              <div class="bk-outcomes-label">Notification outcomes</div>
+              <div class="bk-outcomes">
+                <div class="bk-outcome"><strong>Telegram alert</strong><small>New-lead notification</small></div>
+                <div class="bk-outcome"><strong>Customer email</strong><small>Receipt acknowledgment</small></div>
+                <div class="bk-outcome"><strong>Owner email</strong><small>Notification with enquiry details</small></div>
+              </div>
+            </div>
+          </div>
+          <p class="bk-note">The HTTP response follows successful database persistence. Telegram and email delivery run in the background and may complete after the response.</p>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">05</div>
+        <div>
+          <h3>Technology Stack</h3>
+          <div class="tool-badges">
+            <span class="tag">Formspree</span><span class="tag">Node-RED</span><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">Telegram Bot API</span><span class="tag">SMTP Email</span>
+          </div>
+          <div class="bk-stack">
+            <div class="bk-stack-item"><strong>Formspree</strong><span>Website enquiry intake</span></div>
+            <div class="bk-stack-item"><strong>Node-RED</strong><span>Validation and workflow orchestration</span></div>
+            <div class="bk-stack-item"><strong>Python &amp; Flask</strong><span>Backend API processing</span></div>
+            <div class="bk-stack-item"><strong>SQLite</strong><span>Lead storage</span></div>
+            <div class="bk-stack-item"><strong>Telegram Bot API</strong><span>New-lead alerts</span></div>
+            <div class="bk-stack-item"><strong>SMTP email</strong><span>Customer acknowledgment and owner notification</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">06</div>
+        <div>
+          <h3>Validation &amp; Database Persistence</h3>
+          <p>Node-RED checks that Name is non-empty and Email is valid before passing the booking to the backend. Validated bookings are processed by the Flask API and written to a SQLite database, so every lead leaves a structured record rather than only an email in an inbox.</p>
+          <p>In the final test a synthetic lead was successfully stored in SQLite, with Formspree recorded as the source.</p>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">07</div>
+        <div>
+          <h3>Verified Test Results</h3>
+          <div class="cs-results">
+            <div class="cs-result-item"><div class="cs-result-num">200</div><div class="cs-result-label">HTTP status</div></div>
+            <div class="cs-result-item"><div class="cs-result-num">0.23s</div><div class="cs-result-label">Booking endpoint response time</div></div>
+            <div class="cs-result-item"><div class="cs-result-num">Saved</div><div class="cs-result-label">Test lead stored</div></div>
+            <div class="cs-result-item"><div class="cs-result-num">Formspree</div><div class="cs-result-label">Recorded lead source</div></div>
+          </div>
+          <ul class="bk-list bk-list--check">
+            <li>The lead was saved in SQLite.</li>
+            <li>The Telegram new-lead alert arrived.</li>
+            <li>The customer acknowledgment email arrived.</li>
+            <li>The owner notification email arrived with the enquiry details.</li>
+          </ul>
+          <div class="bk-callout"><strong>How to read these numbers:</strong> 0.23 seconds is the response time of the booking endpoint only. It is not the total time for notifications to be delivered. These results come from the final test on a local setup, not from a public deployment.</div>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">08</div>
+        <div>
+          <h3>Business Value</h3>
+          <p>This pattern is designed to give a business:</p>
+          <ul class="bk-list">
+            <li>A customer receipt acknowledgment as part of the notification workflow.</li>
+            <li>A structured, searchable record of each lead.</li>
+            <li>Owner alerts via Telegram and email, subject to successful delivery.</li>
+          </ul>
+          <p>These are design goals demonstrated by the local test. No revenue, cost-saving or conversion figures are claimed for this project.</p>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">09</div>
+        <div>
+          <h3>Production-Readiness Considerations</h3>
+          <p>The system has been tested locally only. A production rollout would need to address, among other things:</p>
+          <ul class="bk-list">
+            <li>Hosted infrastructure with HTTPS and uptime monitoring.</li>
+            <li>Secure secrets management and credential rotation.</li>
+            <li>Verification of incoming webhook requests, plus spam and rate-limit protection.</li>
+            <li>Retry and failure handling for notifications, with logging and alerting.</li>
+            <li>Database backups, and a managed database if lead volume grows.</li>
+            <li>Data-protection and consent requirements for stored customer details.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">10</div>
+        <div>
+          <h3>Future Improvements <span class="badge badge-gold" style="margin-left:6px;">Proposed — not implemented</span></h3>
+          <p>The ideas below are proposals only. None of them is part of the tested system.</p>
+          <ul class="bk-list bk-list--proposed">
+            <li>Sync leads to a CRM or spreadsheet.</li>
+            <li>WhatsApp Business API alerts alongside Telegram.</li>
+            <li>A lightweight dashboard for viewing and updating lead status.</li>
+            <li>Automated follow-up messages and calendar booking links.</li>
+            <li>Duplicate-lead detection and a retry queue for failed notifications.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cs-step">
+        <div class="cs-step-num">11</div>
+        <div>
+          <h3>Want Something Similar?</h3>
+          <p>If your business handles website enquiries by hand, I can scope an intake-to-alert automation around your own forms, tools and notification channels. Tell me how enquiries reach you today and I'll outline what could be automated.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:1.25rem;">
+            <a href="#contact" class="btn btn-primary" onclick="gtag('event','book_demo_click',{event_category:'lead',event_label:'booking_automation_case_study'});">Discuss a Similar System →</a>
+            <a href="#book" class="btn btn-ghost">Project Discovery</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:28px;" class="reveal">
+      <a href="#portfolio" class="btn btn-ghost btn-sm">← Back to Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     BOOK A STRATEGY CALL
+════════════════════════════════════════════════════════════════ -->
+
 <section id="book" aria-labelledby="book-heading">
   <div class="container">
     <div class="book-grid">
@@ -1286,7 +1513,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           <span style="width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 2s infinite;display:inline-block;"></span>
           Free — No Obligation
         </span>
-        <h2 class="section-title" id="book-heading">Book A Free Strategy Session</h2>
+        <h2 class="section-title" id="book-heading">Project Discovery</h2>
         <p style="color:var(--text-muted);font-size:.95rem;margin:1rem 0 1.5rem;line-height:1.7;">In 30 minutes, I'll audit your current lead flow, identify your biggest automation opportunity, and give you a clear roadmap — no sales pitch.</p>
         <p style="font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-dim);margin-bottom:12px;">What we cover</p>
         <div class="call-topics">
@@ -1369,14 +1596,14 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
 <section id="tech" class="section" style="background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);" aria-labelledby="tech-heading">
   <div class="container">
     <div class="section-header reveal" style="text-align:center;">
-      <span class="badge badge-cyan" style="margin-bottom:1rem;">Tech Stack</span>
-      <h2 class="section-title" id="tech-heading">The Tools That Power<br/>Every Build</h2>
-      <p class="section-sub" style="margin:0 auto;">Industry-leading platforms — not DIY tools. Enterprise-grade reliability with startup-friendly pricing.</p>
+      <span class="badge badge-cyan" style="margin-bottom:1rem;">Platform Options</span>
+      <h2 class="section-title" id="tech-heading">Tools Selected for<br/>Each Project</h2>
+      <p class="section-sub" style="margin:0 auto;">Platforms and services are selected according to project requirements, compatibility, account access, and budget.</p>
     </div>
 
     <div class="tech-grid reveal">
       <div class="tech-item"><div class="tech-logo">🤖</div><div class="tech-name">Botpress</div><div class="tech-role">AI Chatbot Engine</div></div>
-      <div class="tech-item"><div class="tech-logo">🧠</div><div class="tech-name">OpenAI GPT-4</div><div class="tech-role">NLP & Intelligence</div></div>
+      <div class="tech-item"><div class="tech-logo">🧠</div><div class="tech-name">OpenAI Models</div><div class="tech-role">NLP & Intelligence</div></div>
       <div class="tech-item"><div class="tech-logo">💬</div><div class="tech-name">WhatsApp API</div><div class="tech-role">Messaging Channel</div></div>
       <div class="tech-item"><div class="tech-logo">📲</div><div class="tech-name">ManyChat</div><div class="tech-role">Instagram / FB Flows</div></div>
       <div class="tech-item"><div class="tech-logo">⚡</div><div class="tech-name">Make.com</div><div class="tech-role">Workflow Automation</div></div>
@@ -1394,70 +1621,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
 <!-- ═══════════════════════════════════════════════════════════
      TESTIMONIALS — Market-specific
 ════════════════════════════════════════════════════════════════ -->
-<section id="testimonials" class="section" aria-labelledby="testi-heading">
-  <div class="container">
-    <div class="section-header reveal" style="text-align:center;">
-      <span class="badge badge-gold" style="margin-bottom:1rem;">Client Feedback</span>
-      <h2 class="section-title" id="testi-heading">What Clients Say</h2>
-    </div>
 
-    <!-- Nigeria testimonials -->
-    <div class="grid-3 reveal grid-ng">
-      <article class="card testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Before the bot, our agents spent 3 hours a day filtering WhatsApp enquiries. Now only qualified leads reach them. Sales productivity went through the roof."</p>
-        <div class="testi-author">
-          <div class="testi-avatar" style="background:linear-gradient(135deg,var(--accent2),var(--accent));">AB</div>
-          <div><div class="testi-name">Adebayo B.</div><div class="testi-title">Head of Sales, Property Agency · Lagos</div></div>
-        </div>
-      </article>
-      <article class="card testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"The Instagram DM automation pays for itself every week. Customers get instant replies, we get more orders, and my team has time to focus on fulfilment."</p>
-        <div class="testi-author">
-          <div class="testi-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">TN</div>
-          <div><div class="testi-name">Temi N.</div><div class="testi-title">Founder, Fashion Brand · Lagos</div></div>
-        </div>
-      </article>
-      <article class="card testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Patients can now book 24/7 via WhatsApp. Our front desk handles 40% fewer calls and the no-show rate dropped significantly with automated reminders."</p>
-        <div class="testi-author">
-          <div class="testi-avatar" style="background:linear-gradient(135deg,#22c55e,#16a34a);">DA</div>
-          <div><div class="testi-name">Dr. Adeyemi</div><div class="testi-title">Medical Director · Abuja Clinic</div></div>
-        </div>
-      </article>
-    </div>
-
-    <!-- UAE testimonials -->
-    <div class="grid-3 reveal grid-ae" style="display:none!important;">
-      <article class="card testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Our off-plan sales team was drowning in unqualified leads from Facebook. The AI qualifier filters budget and nationality upfront — agents only speak to serious investors now."</p>
-        <div class="testi-author">
-          <div class="testi-avatar" style="background:linear-gradient(135deg,var(--accent3),var(--accent2));">SK</div>
-          <div><div class="testi-name">Samir K.</div><div class="testi-title">Sales Director, Real Estate · Dubai</div></div>
-        </div>
-      </article>
-      <article class="card testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"Deployed the appointment bot for our clinic across two branches. The WhatsApp integration was seamless and patients adapted immediately. Outstanding technical work."</p>
-        <div class="testi-author">
-          <div class="testi-avatar" style="background:linear-gradient(135deg,#22c55e,#0d9488);">RA</div>
-          <div><div class="testi-name">Dr. Rania A.</div><div class="testi-title">Operations Manager, Medical Center · Abu Dhabi</div></div>
-        </div>
-      </article>
-      <article class="card testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <p class="testi-text">"The automation we built handles our Ramadan campaign broadcasts to 4,000+ customers with personalised messages. ROI was immediate and significant."</p>
-        <div class="testi-author">
-          <div class="testi-avatar" style="background:linear-gradient(135deg,#f59e0b,#ea580c);">FH</div>
-          <div><div class="testi-name">Fatima H.</div><div class="testi-title">E-commerce Owner · Sharjah</div></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
 
 <!-- ═══════════════════════════════════════════════════════════
      PRICING — Market-specific
@@ -1466,102 +1630,54 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
   <div class="container">
     <div class="section-header reveal" style="text-align:center;">
       <span class="badge badge-cyan" style="margin-bottom:1rem;">Pricing</span>
-      <h2 class="section-title" id="pricing-heading">Transparent Pricing,<br/>Clear ROI</h2>
-      <p class="section-sub" style="margin:0 auto;">Project-based pricing — no hidden fees. All builds include 30-day post-launch support.</p>
+      <h2 class="section-title" id="pricing-heading">Clear Project Pricing</h2>
+      <p class="section-sub" style="margin:0 auto;">Defined package prices, delivery periods and revision limits. Final deliverables are agreed before work begins.</p>
     </div>
 
-    <!-- Nigeria Pricing -->
     <div class="pricing-grid reveal show-ng">
       <div class="price-card">
-        <div class="price-name">Starter Bot</div>
-        <div class="price-amount">₦150<small>k</small></div>
-        <div class="price-desc">Perfect for businesses that want to automate their first FAQ or simple lead capture flow.</div>
+        <div class="price-name">Starter</div>
+        <div class="price-amount">₦75,000</div>
+        <div class="price-desc">A defined starter project with an agreed scope.</div>
         <ul class="price-features">
-          <li>Single-channel bot (WhatsApp or Web)</li>
-          <li>Up to 10 conversation flows</li>
-          <li>Google Sheets / Airtable integration</li>
-          <li>30-day support</li>
-          <li>Training video</li>
+          <li>3-day delivery period</li>
+          <li>1 revision</li>
+          <li>Project scope agreed before work starts</li>
         </ul>
-        <a href="#contact" class="btn btn-ghost" style="width:100%;justify-content:center;">Get Started</a>
+        <a href="#contact" class="btn btn-ghost" style="width:100%;justify-content:center;">Discuss Starter</a>
       </div>
       <div class="price-card featured">
-        <div class="featured-badge">Most Popular</div>
-        <div class="price-name">Growth Automation</div>
-        <div class="price-amount">₦350<small>k</small></div>
-        <div class="price-desc">Full lead qualification system with CRM integration and automated follow-up sequences.</div>
+        <div class="featured-badge">Standard Package</div>
+        <div class="price-name">Standard</div>
+        <div class="price-amount">₦175,000</div>
+        <div class="price-desc">A broader project scope agreed with you before implementation.</div>
         <ul class="price-features">
-          <li>WhatsApp + Web chatbot</li>
-          <li>Lead qualification & scoring</li>
-          <li>CRM integration (HubSpot / Airtable)</li>
-          <li>Appointment booking (Calendly)</li>
-          <li>Automated follow-up sequences</li>
-          <li>Team notification system</li>
-          <li>30-day support</li>
+          <li>5-day delivery period</li>
+          <li>2 revisions</li>
+          <li>Project scope agreed before work starts</li>
         </ul>
-        <a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center;">Book a Call</a>
+        <a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center;">Discuss Standard</a>
       </div>
       <div class="price-card">
-        <div class="price-name">Enterprise</div>
-        <div class="price-amount" style="font-size:1.5rem;">Custom</div>
-        <div class="price-desc">Full-stack automation for complex multi-channel, multi-team operations.</div>
+        <div class="price-name">Advanced</div>
+        <div class="price-amount">₦350,000</div>
+        <div class="price-desc">A larger or more involved project with its scope agreed in advance.</div>
         <ul class="price-features">
-          <li>Multi-channel (WhatsApp + Instagram + Web)</li>
-          <li>Custom AI training on your data</li>
-          <li>Advanced CRM workflows</li>
-          <li>Analytics dashboard</li>
-          <li>Dedicated support (3 months)</li>
-          <li>Staff training sessions</li>
+          <li>7-day delivery period</li>
+          <li>3 revisions</li>
+          <li>Project scope agreed before work starts</li>
         </ul>
-        <a href="#" data-wa-auto="1" class="btn btn-ghost" style="width:100%;justify-content:center;" target="_blank" rel="noopener">Let's Talk</a>
+        <a href="#contact" class="btn btn-ghost" style="width:100%;justify-content:center;">Discuss Advanced</a>
       </div>
     </div>
 
-    <!-- UAE Pricing -->
-    <div class="pricing-grid reveal show-ae" style="display:none;">
-      <div class="price-card">
-        <div class="price-name">Starter Bot</div>
-        <div class="price-amount">AED 1,500</div>
-        <div class="price-desc">For SMEs and service businesses automating their first customer touchpoint.</div>
-        <ul class="price-features">
-          <li>Single-channel bot (WhatsApp or Web)</li>
-          <li>Up to 10 conversation flows</li>
-          <li>Google Sheets / Airtable integration</li>
-          <li>30-day support</li>
-        </ul>
-        <a href="#contact" class="btn btn-ghost" style="width:100%;justify-content:center;">Get Started</a>
-      </div>
-      <div class="price-card featured">
-        <div class="featured-badge">Most Popular</div>
-        <div class="price-name">Growth Automation</div>
-        <div class="price-amount">AED 3,500</div>
-        <div class="price-desc">Full lead qualification and CRM automation for agencies and developers.</div>
-        <ul class="price-features">
-          <li>WhatsApp + Web chatbot</li>
-          <li>Lead qualification & scoring</li>
-          <li>CRM integration (HubSpot / Airtable)</li>
-          <li>Calendly booking integration</li>
-          <li>Automated follow-up sequences</li>
-          <li>30-day support</li>
-        </ul>
-        <a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center;">Book a Call</a>
-      </div>
-      <div class="price-card">
-        <div class="price-name">Enterprise</div>
-        <div class="price-amount" style="font-size:1.5rem;">Custom</div>
-        <div class="price-desc">Multi-channel, multi-team automation for high-volume operations.</div>
-        <ul class="price-features">
-          <li>Multi-channel automation</li>
-          <li>Custom AI model fine-tuning</li>
-          <li>Advanced CRM workflows</li>
-          <li>Analytics & reporting</li>
-          <li>3-month dedicated support</li>
-        </ul>
-        <a href="#" data-wa-auto="1" class="btn btn-ghost" style="width:100%;justify-content:center;" target="_blank" rel="noopener">Let's Talk</a>
-      </div>
+    <div class="reveal show-ae" style="display:none;text-align:center;padding:28px 16px;">
+      <h3>International Projects</h3>
+      <p>International projects are quoted individually in USD after the requirements and scope have been discussed.</p>
+      <a href="#contact" class="btn btn-primary">Request an International Quote</a>
     </div>
 
-    <p style="text-align:center;margin-top:1.5rem;font-size:.8rem;color:var(--text-dim);" class="reveal">All prices are project-based. Monthly retainer packages available for ongoing management.</p>
+    <p style="text-align:center;margin-top:1.5rem;font-size:.85rem;color:var(--text-dim);" class="reveal">Payment terms: 50% deposit before work starts and 50% before handover. Third-party costs are separate unless included in writing. Quotes are valid for 7 calendar days.</p>
   </div>
 </section>
 
@@ -1572,51 +1688,50 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
   <div class="container">
     <div class="section-header reveal" style="text-align:center;">
       <span class="badge badge-cyan" style="margin-bottom:1rem;">FAQ</span>
-      <h2 class="section-title" id="faq-heading">Questions I Get Asked<br/>Before Every Project</h2>
+      <h2 class="section-title" id="faq-heading">Questions Before Starting a Project</h2>
     </div>
-
     <div style="max-width:740px;margin:0 auto;" class="reveal">
       <div class="faq-item">
         <button class="faq-q" id="faq-q1" onclick="toggleFaq(this)" aria-expanded="false">
-          Do I need technical knowledge to manage the bot after launch?
+          Do I need technical knowledge to use the system?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
-        <div class="faq-a" role="region" aria-labelledby="faq-q1"><p>No. I deliver a training video and documentation so your team can update FAQ responses, add new flows, and adjust messaging independently. For deeper changes, I offer monthly retainer support.</p></div>
+        <div class="faq-a" role="region" aria-labelledby="faq-q1"><p>That depends on the system and platform selected. Handover instructions or documentation can be discussed and included in the agreed project scope.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" id="faq-q2" onclick="toggleFaq(this)" aria-expanded="false">
-          How long does it take to go live?
+          How long will my project take?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
-        <div class="faq-a" role="region" aria-labelledby="faq-q2"><p>Most projects: 5–10 business days from kickoff to launch. Simple bots (FAQ + lead capture): 2–3 days. Complex multi-channel systems with CRM integrations: 2–3 weeks. You'll get a working prototype within 48 hours of the strategy call.</p></div>
+        <div class="faq-a" role="region" aria-labelledby="faq-q2"><p>The listed package delivery periods are 3 days for Starter, 5 days for Standard and 7 days for Advanced. The agreed scope, access to required accounts and third-party dependencies can affect the schedule.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" id="faq-q3" onclick="toggleFaq(this)" aria-expanded="false">
-          What WhatsApp account do I need?
+          Do I need a WhatsApp Business API account?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
-        <div class="faq-a" role="region" aria-labelledby="faq-q3"><p>You need a WhatsApp Business Account connected to the official WhatsApp Business API. I can help you set this up through a BSP (Business Solution Provider) as part of the project — it's typically straightforward and takes 1–3 days for approval.</p></div>
+        <div class="faq-a" role="region" aria-labelledby="faq-q3"><p>Only if the agreed project requires an official WhatsApp Business Platform integration. Account eligibility, provider requirements, approval and third-party charges depend on the relevant platform and provider.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" id="faq-q4" onclick="toggleFaq(this)" aria-expanded="false">
-          Will the bot sound robotic to my customers?
+          Can an automated chatbot respond naturally?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
-        <div class="faq-a" role="region" aria-labelledby="faq-q4"><p>No — this is the biggest misconception about chatbots. I train the bot on your brand voice, use conversational language, and integrate GPT-4 for natural responses. Most clients say customers can't tell it's a bot until they ask directly.</p></div>
+        <div class="faq-a" role="region" aria-labelledby="faq-q4"><p>Conversation design and response style depend on the selected platform, configuration and project requirements. The expected behaviour should be agreed and tested as part of the project.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" id="faq-q5" onclick="toggleFaq(this)" aria-expanded="false">
-          What happens when the bot can't answer a question?
+          Can a person take over when needed?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
-        <div class="faq-a" role="region" aria-labelledby="faq-q5"><p>Every bot includes a human handoff flow — when the bot doesn't have a confident answer, it collects the customer's message and contact info, then notifies your team immediately via WhatsApp or email to follow up.</p></div>
+        <div class="faq-a" role="region" aria-labelledby="faq-q5"><p>A human handoff can be included where the selected platform supports it and it is part of the agreed scope. The handoff process and notification channels will be defined before implementation.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" id="faq-q6" onclick="toggleFaq(this)" aria-expanded="false">
-          Do you work with international clients?
+          Do you accept international projects?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button>
-        <div class="faq-a" role="region" aria-labelledby="faq-q6"><p>Yes. I work with clients in Nigeria, UAE, UK, and the US. All communication is via WhatsApp, email, or Zoom. Payments accepted via bank transfer, Paystack, or international wire. Time zones are never a barrier.</p></div>
+        <div class="faq-a" role="region" aria-labelledby="faq-q6"><p>International projects can be discussed and are quoted individually in USD. The payment terms are 50% before work starts and 50% before handover. Third-party costs are separate unless included in writing.</p></div>
       </div>
     </div>
   </div>
@@ -1644,15 +1759,15 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
         </div>
 
         <div style="margin-top:2rem;padding:20px;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);">
-          <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:12px;">Response Time</div>
-          <div style="display:flex;align-items:center;gap:8px;font-size:.875rem;"><span style="color:var(--green);">●</span> WhatsApp — usually within 1 hour</div>
-          <div style="display:flex;align-items:center;gap:8px;font-size:.875rem;margin-top:6px;"><span style="color:var(--gold);">●</span> Email — within 24 hours</div>
+          <div style="font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted);margin-bottom:12px;">Contact Options</div>
+          <div style="display:flex;align-items:center;gap:8px;font-size:.875rem;"><span style="color:var(--green);">●</span> WhatsApp — contact directly</div>
+          <div style="display:flex;align-items:center;gap:8px;font-size:.875rem;margin-top:6px;"><span style="color:var(--gold);">●</span> Email — send your enquiry</div>
         </div>
       </div>
 
       <div class="contact-form reveal reveal-delay-1">
         <h3 style="font-family:var(--font-display);font-size:1.1rem;font-weight:600;margin-bottom:1.5rem;">Free Strategy Enquiry</h3>
-        <form id="contact-form" onsubmit="handleSubmit(event)" novalidate>
+        <form id="contact-form" onsubmit="handleSubmit(event)">
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
             <div class="form-group">
               <label for="fname">First Name</label>
@@ -1700,16 +1815,18 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           </div>
           <div class="form-group">
             <label for="message">Tell me about your biggest challenge</label>
-            <textarea id="message" name="message" placeholder="e.g. We get 50+ WhatsApp leads per day but can only respond to half of them in time..."></textarea>
+            <textarea id="message" name="message" placeholder="e.g. We receive customer enquiries through several channels and want to improve how we manage and follow them up..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+          <p style="font-size:.82rem;color:var(--text-dim);margin:0 0 1rem;line-height:1.6;">Submitting an enquiry is free. After we confirm your project requirements and agree on the scope, you will receive a secure deposit payment link.</p>
+<div id="turnstile-container" class="form-group" style="display:none;justify-content:center;margin:0 0 1rem;"><div class="cf-turnstile" data-sitekey="0x4AAAAAAFuV15M91mZuWYes"></div></div>
+<button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
             Send Enquiry — It's Free
           </button>
         </form>
         <div class="form-success" id="form-success">
           <div style="font-size:2rem;margin-bottom:.5rem;">✅</div>
           <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:600;">Message received!</div>
-          <div style="color:var(--text-muted);font-size:.875rem;margin-top:.5rem;">I'll be in touch within 24 hours. For faster response, WhatsApp me directly.</div>
+          <div style="color:var(--text-muted);font-size:.875rem;margin-top:.5rem;">Thank you. Your enquiry has been submitted.</div>
         </div>
       </div>
     </div>
@@ -1722,19 +1839,18 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
 <section id="final-cta" aria-labelledby="finalcta-heading">
   <div class="container">
     <div class="cta-banner reveal">
-      <span class="badge badge-gold" style="margin-bottom:1.5rem;">Limited Availability</span>
-      <h2 id="finalcta-heading">Every Day Without Automation<br/>Is Leads You're Leaving Behind</h2>
-      <p>Book a free 30-minute strategy call. I'll audit your current lead flow and show you exactly where automation could double your conversion rate.</p>
+      <span class="badge badge-gold" style="margin-bottom:1.5rem;">Start a Project Discussion</span>
+      <h2 id="finalcta-heading">Make Your Business Workflows More Efficient</h2>
+      <p>Tell me about the process you want to improve. We can discuss the requirements, suitable automation options and a clearly defined project scope.</p>
       <div class="cta-actions">
         <a href="#contact" class="btn btn-primary" style="font-size:1rem;padding:15px 32px;" onclick="gtag('event','book_demo_click',{event_category:'lead',event_label:'final_cta'});">
-          📞 Book Free Strategy Call
+          Discuss Your Project
         </a>
         <a href="#" data-wa-auto="1" target="_blank" rel="noopener" class="btn btn-wa" style="font-size:1rem;padding:15px 32px;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.131.554 4.13 1.523 5.868L0 24l6.304-1.497A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.938 0-3.747-.528-5.29-1.448l-.379-.225-3.743.889.909-3.659-.248-.388A9.818 9.818 0 012.182 12C2.182 6.583 6.583 2.182 12 2.182S21.818 6.583 21.818 12 17.417 21.818 12 21.818z"/></svg>
           WhatsApp Now
         </a>
       </div>
-      <p style="font-size:.75rem;color:var(--text-dim);margin-top:1rem;">No obligation. No sales pressure. Just honest advice.</p>
+      <p style="font-size:.75rem;color:var(--text-dim);margin-top:1rem;">Project scope, pricing and delivery expectations are agreed before work begins.</p>
     </div>
   </div>
 </section>
@@ -1787,7 +1903,7 @@ footer{padding:40px 0 24px;border-top:1px solid var(--border);}
           <a href="#book">Book a Call</a>
           <a href="#faq">FAQ</a>
           <a href="#contact">Contact</a>
-          <a href="mailto:kographicautomation@gmail.com">kographicautomation@gmail.com</a>
+          <a href="mailto:kograhicautomation@gmail.com">kograhicautomation@gmail.com</a>
         </div>
       </div>
     </div>
@@ -1881,6 +1997,13 @@ function toggleFaq(btn){
   btn.setAttribute('aria-expanded',open);
 }
 
+// Hostless intake configuration
+const USE_HOSTLESS_INTAKE = true;
+const turnstileContainer = document.getElementById('turnstile-container');
+if(turnstileContainer){
+  turnstileContainer.style.display = 'flex';
+}
+
 // ─── FORM ────────────────────────────────────────────────────────
 async function handleSubmit(e){
   e.preventDefault();
@@ -1890,33 +2013,83 @@ async function handleSubmit(e){
   const data=new FormData(form);
   btn.disabled=true;
   btn.textContent='Sending…';
+
   try{
-    const res=await fetch('https://formspree.io/f/xqeovkjb',{method:'POST',body:data,headers:{Accept:'application/json'}});
-    if(res.ok){
-      gtag('event','book_demo_click',{event_category:'lead',event_label:'contact_form'});
-      // Send lead to n8n (fire-and-forget — don't block the success state)
-      fetch('https://kograhic.app.n8n.cloud/webhook/lead-test',{
+    if(USE_HOSTLESS_INTAKE){
+      const firstName=String(data.get('fname') || '').trim();
+      const lastName=String(data.get('lname') || '').trim();
+      const payload={
+        name:[firstName,lastName].filter(Boolean).join(' '),
+        email:String(data.get('email') || '').trim(),
+        phone:String(data.get('whatsapp') || '').trim(),
+        industry:String(data.get('industry') || '').trim(),
+        service:String(data.get('service') || '').trim(),
+        message:String(data.get('message') || '').trim(),
+        turnstile_token:String(data.get('cf-turnstile-response') || '')
+      };
+
+      if(!payload.turnstile_token){
+        btn.disabled=false;
+        btn.textContent="Send Enquiry — It's Free";
+        alert('Please complete the security check and try again.');
+        return;
+      }
+
+      const res=await fetch('https://kograhic-booking-automation.hostless.app/api/public/leads',{
         method:'POST',
-        headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({
-          Name: (data.get('fname')||'').trim()+' '+(data.get('lname')||'').trim(),
-          Email: data.get('email')||'',
-          WhatsApp: data.get('whatsapp')||'',
-          Industry: data.get('industry')||'',
-          Service: data.get('service')||'',
-          Message: data.get('message')||''
-        })
-      }).catch(()=>{}); // silent fail — Formspree is the source of truth
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify(payload)
+      });
+
+      let result={};
+      try{ result=await res.json(); }catch(parseError){ result={}; }
+
+      if(res.status===201 && result.success===true){
+        try{
+          gtag('event','book_demo_click',{event_category:'lead',event_label:'contact_form'});
+        }catch(analyticsError){
+          console.warn('Analytics event could not be recorded.');
+        }
+        form.style.display='none';
+        success.style.display='block';
+        return;
+      }
+
+      if(window.turnstile) window.turnstile.reset();
+      btn.disabled=false;
+      btn.textContent="Send Enquiry — It's Free";
+
+      const messages={
+        400:'Please check your details and try again.',
+        403:'The security check could not be verified. Please try again.',
+        409:'This submission may already have been received. Please contact us on WhatsApp if you need help.',
+        429:'Too many attempts. Please wait a moment before trying again.',
+        503:'The booking service is temporarily unavailable. Please try again later or contact us on WhatsApp.'
+      };
+      alert(messages[res.status] || 'Something went wrong. Please try again or reach out on WhatsApp.');
+      return;
+    }
+
+    const res=await fetch('https://formspree.io/f/xqeovkjb',{
+      method:'POST',body:data,headers:{Accept:'application/json'}
+    });
+    if(res.ok){
+      try{
+        gtag('event','book_demo_click',{event_category:'lead',event_label:'contact_form'});
+      }catch(analyticsError){
+        console.warn('Analytics event could not be recorded.');
+      }
       form.style.display='none';
       success.style.display='block';
-    } else {
+    }else{
       btn.disabled=false;
-      btn.textContent='Send Message';
+      btn.textContent="Send Enquiry — It's Free";
       alert('Something went wrong. Please try again or reach out on WhatsApp.');
     }
   }catch(err){
+    if(USE_HOSTLESS_INTAKE && window.turnstile) window.turnstile.reset();
     btn.disabled=false;
-    btn.textContent='Send Message';
+    btn.textContent="Send Enquiry — It's Free";
     alert('Network error. Please try again or reach out on WhatsApp.');
   }
 }
